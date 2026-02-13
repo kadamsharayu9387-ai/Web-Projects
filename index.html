@@ -1,0 +1,756 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Website</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrap Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- Bootstrap Link -->
+
+
+    <!-- Font Awesome Cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <!-- Font Awesome Cdn -->
+
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap" rel="stylesheet">
+    <!-- Google Fonts -->
+  <style>
+    button{
+     color:white;
+     background:orange;
+     border-radius:10px;
+     font-size:25px;
+}
+body{
+  text-align:center;
+}
+span{
+  color:orange;font-family:Impact;
+}
+
+.packages h1{
+        text-align: center;
+        margin-top: 30px;
+        font-weight: 600px;
+        text-shadow: 0px 1px 1px ;
+        color:orange;
+}
+.packages h1 span {
+    color: orange;
+}
+.packages .card{
+        align-items: bottom;
+        border-radius: 45px;
+        border: none;
+        box-shadow: rgba(0,0,0,0.8) 0px 4px 12px;
+}
+
+.packages .card img{
+        border-radius: 5px;
+}
+.packages .card .card-body{
+        background: transparent;
+}
+.packages .card .card-body h3{
+        font-size: 25px;
+        font-weight: 600;
+}
+.packages .card .card-body p{
+       font-size:15px;
+}
+.checked{
+       color: #ffa500;
+}
+.star i{
+      font-size: 15px;
+}
+.packages .cad .card-body h6{
+      font-size: 20px;
+}
+.packages .card .card-body a{
+      padding: 10px;
+      text-decoration: none;
+      backgroung: #ffa500;
+      color: white;
+      border-radius: 5px
+}
+.services{
+       background: #f9f9f9;
+       margin-top: 50px;
+       color:black;
+}
+.services .card{
+       box-shadow: rgba(0,0,0,0.1) 0px 4px;
+       border: none;
+       cursor: pointer;
+}
+.services .card i{
+       font-size: 80px;
+       text-align: center;
+       color: #ffa500;
+       margin-top: 20px;
+}
+.services .card .card-body h3{
+       font-weight: 600;
+}
+.services .card .card-body{
+       text-align: center;
+}
+.gallary{
+       margin-top: 50px;
+}
+.gallary .card{
+       border-radius: 10px;
+       box-shadow: rgba(0,0,0,0.1) 0px 4px 12px;
+       cursor: pointer;
+}
+.gallary .card imp{
+       border-radius: 10px;
+       transition: 0.5s;
+}
+.gallary .card img:hover{
+       transform: scale(1.1);
+}
+.about{
+     margin-top: 50px;
+     background: #f9f9f9;
+}
+.about .card{
+     border-radius: 10px;
+}
+.about .card img{
+     border-radius: 10px;
+}
+.about h2{
+     font-weight: 600;
+     letter-spacing: 1px;
+}
+.about p{
+     font-weight: 500;
+}
+#about-btn{
+     width: 150px;
+     height: 38px;
+     border: none;
+     border-radius: 5px;
+     background: #ffa500;
+     colour: white;
+     letter-spacing: 2px;
+     font-weight: 550;
+     transition: 0.5s ease;
+     cursor: pointer;
+}
+#about-btn:hover{
+     width: 170px;
+}
+@media (max-width:765px){
+        .about{
+             padding: 0;
+         }
+}
+#footer{
+     width: 100%;
+     margin-top: 150px;
+     text-align: center;
+     background: #f9f9f9;
+}
+#footer h1{
+     font-weight: 600;
+     padding-top: 30px;
+     text-shadow: 0px 0px 1px black;
+}
+#footer h1 span{
+     color: #ffa500;
+}
+
+button{
+  color:white;
+  background:orange;
+}
+
+
+
+
+
+  </style>
+</head>
+<body>
+ 
+
+
+
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg" id="navbar">
+        <div class="container">
+          <a class="navbar-brand" href="index.html" id="logo"><span>T</span>ravel</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+            <span><i class="fa-solid fa-bars"></i></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#book">Book</a>
+              </li>
+              <li class="nav-item" >
+                <a class="nav-link" href="#packages" >Packages</a>
+              </li>
+              <li class="nav-item" >
+                <a class="nav-link" href="#services">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#gallary">Gallary</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+              </li>
+             
+            </ul>
+            <form class="d-flex">
+              <input class="form-control me-2" type="text" placeholder="Search">
+              <button class="btn btn-primary" type="button">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    <!-- Navbar End -->
+
+
+
+
+
+    <!-- Home Section Start -->
+    <div class="home">
+        <div class="content">
+            <h5>Welcome To World</h5>
+            <h1>Visit <span class="changecontent"></span></h1>
+            <p>"Embark on your dream journey with us – where every destination is a new adventure waiting to be discovered."</p>
+            <a href="#book">Book Place</a>
+        </div>
+    </div>
+    <!-- Home Section End -->
+
+
+
+
+
+    <!-- Section Book Start -->
+    <section class="book" id="book">
+      <div class="container">
+
+        <div class="main-text">
+          <h1><span>B</span>ook</h1>
+        </div>
+        
+        <div class="row">
+
+          <div class="col-md-6 py-3 py-md-0">
+            <div class="card">
+              <img src="./images/book-img.png" alt="">
+            </div>
+          </div>
+
+          <div class="col-md-6 py-3 py-md-0">
+            <form action="#">
+
+              <input type="text" class="form-control" placeholder="Name" required><br>
+              <input type="text" class="form-control" placeholder="Address" required><br>
+              <input type="number" id="Mobile No" name="smobile" class="form-control" placeholder="mobile No" min=1000000000 max=9999999999 required><br>
+              <input type="text" class="form-control" placeholder="Place" required ><br>
+              <input type="text" class="form-control" placeholder="Where to" id="x" required><br>
+              <input type="text" class="form-control" placeholder="Package" id="y" required><br>
+              <input type="text" class="form-control" placeholder="How Many Peoples" required><br>
+              <input type="text" class="form-control" placeholder="Arrivals" id="z1" required><br>
+              <input type="text" class="form-control" placeholder="Leaving" id="z2" required><br>
+              
+              <input type="submit" value="Book Now" class="submit" required>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- Section Book End -->
+
+
+
+
+
+
+
+
+    <!-- Section Packages Start -->
+    </br><section class="packages" id="packages">
+      <div class="container">
+        
+        <div class="main-txt">
+          <h1><span>P</span>ackages</h1>
+        </div>
+
+        <div class="row" style="margin-top: 30px;">
+
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card">
+              <img src="./images/uk.png" alt="">
+              <div class="card-body">
+                <h3>United Kingdom</h3>
+                <p>United Kingdom is a melting pot of history, culture, and innovation, shaping the world in myriad ways.</p>
+                <div class="star">
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <i class="fa-solid fa-star "></i>
+                  <i class="fa-solid fa-star "></i>
+                </div>
+                <h6>Price: <strong>$500</strong></h6>
+                <a href="#book"><button onclick="getplace('United Kingdom',100000,'12-04-2024','25-04-2024')">Book Now</button></a>
+                   <script>
+         function getplace(location,price,depart,arrival){
+           e1=document.getElementById("x")
+           e2=document.getElementById("y")
+           e3=document.getElementById("z1")
+           e4=document.getElementById("z2")
+           e1.value=location
+           e2.value=price
+           e3.value=depart
+           e4.value=arrival
+           }
+  </script>  
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card">
+              <img src="./images/france.png" alt="">
+              <div class="card-body">
+                <h3>France</h3>
+                <p>France, a land of romance, gastronomy, and art, embodies elegance and sophistication.</p>
+                <div class="star">
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <i class="fa-solid fa-star "></i>
+                  <i class="fa-solid fa-star "></i>
+                </div>
+                <h6>Price: <strong>$500</strong></h6>
+                <a href="#book"><button onclick="getplace('France',100000,'12-04-2024','25-04-2024')">Book Now</button></a>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card">
+              <img src="./images/pakistan.png" alt="">
+              <div class="card-body">
+                <h3>Pakistan</h3>
+                <p>Pakistan, a land of diverse landscapes, rich history, and warm hospitality, pulsates with vibrant culture and resilience.</p>
+                <div class="star">
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <i class="fa-solid fa-star "></i>
+                  <i class="fa-solid fa-star "></i>
+                </div>
+                <h6>Price: <strong>$500</strong></h6>
+                <a href="#book"><button onclick="getplace('pakistan',100000,'12-04-2024','25-04-2024')">Book Now</button></a>
+              </div>
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+
+
+        <div class="row" style="margin-top: 30px;">
+
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card">
+              <img src="./images/italy.png" alt="">
+              <div class="card-body">
+                <h3>Italy</h3>
+                <p>Italy, renowned for its exquisite cuisine, timeless art, and breathtaking landscapes, epitomizes la dolce vita.</p>
+                <div class="star">
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <i class="fa-solid fa-star "></i>
+                  <i class="fa-solid fa-star "></i>
+                </div>
+                <h6>Price: <strong>$500</strong></h6>
+                <a href="#book"><button onclick="getplace('Italy',100000,'12-04-2024','25-04-2024')">Book Now</button></a>
+              </div>
+            </div>
+
+          </div>
+          
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card">
+              <img src="./images/india.png" alt="">
+              <div class="card-body">
+                <h3>India</h3>
+                <p>India, a land of ancient wisdom, vibrant colors, and diverse cultures, is a tapestry of tradition and modernity.</p>
+                <div class="star">
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <i class="fa-solid fa-star "></i>
+                  <i class="fa-solid fa-star "></i>
+                </div>
+                <h6>Price: <strong>$500</strong></h6>
+                <a href="#book"><button onclick="getplace('India',100000,'12-04-2024','25-04-2024')">Book Now</button></a>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card">
+              <img src="./images/us.png" alt="">
+              <div class="card-body">
+                <h3>United States</h3>
+                <p>United States, a beacon of freedom, innovation, and opportunity, encompasses vast landscapes and a kaleidoscope of cultures.</p>
+                <div class="star">
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <span><i class="fa-solid fa-star checked"></i></span>
+                  <i class="fa-solid fa-star "></i>
+                  <i class="fa-solid fa-star "></i>
+                </div>
+                <h6>Price: <strong>$500</strong></h6>
+                <a href="#book"><button onclick="getplace('United States,100000,'12-04-2024','25-04-2024'')">Book Now</button></a>
+              </div>
+              </div>
+
+          </div>
+
+
+
+        </div>
+
+
+      </div>
+    </section>
+    <!-- Section Packages End -->
+
+
+
+
+
+
+
+    <!-- Section Services Start -->
+    <section class="services" id="services">
+      <div class="container">
+
+        <div class="main-txt">
+          <h1><span>S</span>ervices</h1>
+        </div>
+
+        <div class="row" style="margin-top: 30px;">
+
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card">
+              <i class="fas fa-hotel"></i>
+              <div class="card-body">
+                <h3>Affordable Hotel</h3>
+                <p>Discover affordable comfort and convenience with our curated selection of 
+                  hotel services tailored to enhance your travel experience.</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card">
+              <i class="fas fa-utensils"></i>
+              <div class="card-body">
+                <h3>Food & Drinks</h3>
+                <p>Indulge in a culinary journey of exquisite flavors and refreshing drinks 
+                  curated to tantalize your taste buds during your travels with us.</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card">
+              <i class="fas fa-bullhorn"></i>
+              <div class="card-body">
+                <h3>Safty Guide</h3>
+                <p>Ensure peace of mind throughout your journey with our comprehensive safety guide 
+                  services, designed to prioritize your well-being at every step of the way.</p>
+              </div>
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+
+        <div class="row" style="margin-top: 30px;">
+
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card">
+              <i class="fas fa-globe-asia"></i>
+              <div class="card-body">
+                <h3>Around The World</h3>
+                <p>Embark on a global adventure with our diverse range of services, tailored to fulfill 
+                  your wanderlust and create unforgettable experiences across the globe.</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card">
+              <i class="fas fa-plane"></i>
+              <div class="card-body">
+                <h3>Fastest Travel</h3>
+                <p>Experience seamless and expedited travel with our fastest travel services, ensuring 
+                  you reach your destination efficiently and without delay</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card">
+              <i class="fas fa-hiking"></i>
+              <div class="card-body">
+                <h3>Adventures</h3>
+                <p>Embark on thrilling escapades and adrenaline-pumping adventures with our curated 
+                  selection of adventure services, promising unforgettable experiences for the daring traveler.</p>
+              </div>
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+      </div>
+    </section>
+    <!-- Section Services End -->
+
+
+
+
+    <!-- Section Gallary Start -->
+    <section class="gallary" id="gallary">
+      <div class="container">
+
+        <div class="main-txt">
+          <h1><span>G</span>allary</h1>
+        </div>
+
+        <div class="row" style="margin-top: 30px;">
+          <div class="col-md-4 py-3 py-md-0">
+            <div class="card">
+              <img src="./images/g1.png" alt="" height="230px">
+            </div>
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+            <div class="card">
+              <img src="./images/g2.png" alt="" height="230px">
+            </div>
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+            <div class="card">
+              <img src="./images/g3.png" alt="" height="230px">
+            </div>
+          </div>
+        </div>
+
+
+        <div class="row" style="margin-top: 30px;">
+          <div class="col-md-4 py-3 py-md-0">
+            <div class="card">
+              <img src="./images/g4.png" alt="" height="230px">
+            </div>
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+            <div class="card">
+              <img src="./images/g5.png" alt="" height="230px">
+            </div>
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+            <div class="card">
+              <img src="./images/g6.png" alt="" height="230px">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- Section Gallary End -->
+
+
+
+
+
+
+
+    <!-- About Start -->
+    <section class="about" id="about">
+      <div class="container">
+
+        <div class="main-txt">
+          <h1>About <span>Us</span></h1>
+        </div>
+
+        <div class="row" style="margin-top: 50px;">
+
+          <div class="col-md-6 py-3 py-md-0">
+            <div class="card">
+              <img src="./images/about-img.png" alt="">
+            </div>
+          </div>
+
+          <div class="col-md-6 py-3 py-md-0">
+            <h2>How Travel Agency Work</h2>
+            <p>A travel agency helps clients plan and book trips Clients share performances and agents create personalized itineraries, handling booking for flights, hotels, etc. They assist with documentation, manage payments, and offer support during travel. Some provide travel insurance. Online agencies leverage technology, but the core involves personalized service, expertise and client support..</p>
+            <button id="about-btn">Read More...</button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <!-- About End -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Feedback</title>
+</head>
+
+<style>
+
+           body{
+                   text-align:center;
+           }
+           span{
+                   color:orange;font-family:Impact;
+           }
+
+                   .feedback-container{
+                   background-color:#fff;
+                   padding:20px;
+                   border-radius:8px;
+                   box-shadow:0 0 10px rgba(0,0,0.1);
+                   width:400px;
+                   margin-top: 100px;
+               }
+                  label{
+                         display:block;
+                         margin:10px 0;
+                   textarea{
+                      width:100%;
+                      height:100px;
+                      padding:10px;
+                      margin:8px 0;
+                      box-sizing:border-box;
+              }
+                  button{
+                          width:100%
+                          padding:10px;
+                      margin:8px 0;
+                      box-sizing:border-box;
+              }
+                  button{
+                          width:100%
+                          padding: 10px;
+                          background-color:#3498db;
+                          color:fff;
+                          border;none;
+                          border-radius:4px;
+                          cursor:pointer;
+              }
+                button hover{
+                                background-color:#2980b9;
+                }
+                button{
+                       color:white;
+                       background:orange;
+                 }
+
+                 </style>
+        </head>
+        <body>
+             <center>   
+                <div class="feedback-container">
+                     <h2><Span>F</span>eedback</h2>
+                     <form action="#">
+                             
+                      
+                             <label for="studentid"><b>Name:</b></lable>
+                             <input type="text" id="studentid" name="studentid" pattern="[A-Za-z\s]+" title="Please enter a valid name" required><br>
+                             <label for="email"><b>Youremail:</b></lable>
+                             <input type="email"id="email" name="email" requried><br>   
+                             <label style="text align:center;" for="feedback"><b>Feedback:</b></lable>
+                             <textarea id="feedback"name="feedback" requried></textarea><br><br>
+
+                             <center>
+                             <button type="submit">Submit </button><center></center>
+                             </center>
+                  </form>
+             </div>
+            </center> 
+           </body>
+      </html>
+
+
+
+
+
+
+    <!-- Footer Start -->
+    <footer id="footer">
+      <h1><span>T</span>ravel</h1>
+      <div class="credit">
+        <p>Designed By <a href="#">SSK Coding</a></p>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+
+
+
+
+
+
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</body>
+</html>
